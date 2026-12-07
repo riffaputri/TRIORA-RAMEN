@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda | TRIORA RAMEN</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    },
+                    colors: {
+                        gold: '#ffd84d',
+                        cream: '#fff3d9',
+                        ramen: '#a50909'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-[#090909] text-[#f5eee2] font-sans overflow-x-hidden scroll-smooth">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 flex flex-col lg:flex-row justify-between items-center gap-4 px-4 sm:px-[6%] py-4 bg-gradient-to-r from-black to-[#300606] border-b-2 border-[#a50909] shadow-lg">
+
+        <!-- LOGO -->
+        <a href="index.html" class="flex items-center justify-center gap-3">
+
+            <img
+                src="assets/logo.jpeg"
+                alt="Logo Triorа Ramen"
+                class="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 rounded-full object-contain"
+            >
+
+            <div class="font-serif text-xl sm:text-2xl font-extrabold text-gold">
+                TRIORA RAMEN
+
+                <span class="block text-[9px] tracking-[4px] text-[#fff0d0] text-center font-sans">
+                    JAPANESE FOOD
+                </span>
+            </div>
+
+        </a>
+
+        <!-- MENU NAVIGASI -->
+        <div class="w-full lg:w-auto flex flex-wrap justify-center items-center gap-x-3 gap-y-3 sm:gap-x-5 text-[10px] sm:text-[11px] font-bold">
+
+            <a href="index.html" class="text-gold">BERANDA</a>
+            <a href="menu.html" class="hover:text-gold">MENU</a>
+            <a href="keistimewaan.html" class="hover:text-gold">KEISTIMEWAAN</a>
+            <a href="ulasan.html" class="hover:text-gold">ULASAN</a>
+            <a href="ourteam.html" class="hover:text-gold">OUR TEAM</a>
+            <a href="tentang.html" class="hover:text-gold">TENTANG KAMI</a>
+
+        </div>
+
+        <!-- TOMBOL MENU -->
+        <a href="menu.html" class="bg-gradient-to-r from-[#b10d0d] to-[#650606] px-5 py-3 rounded-full text-xs font-bold whitespace-nowrap">
+            Lihat Menu →
+        </a>
+
+    </nav>
+
+
+    <!-- BERANDA / HERO -->
+    <section class="px-4 sm:px-[8%] py-7 sm:py-10 bg-gradient-to-br from-black to-[#1c0505]">
+
+        <div class="flex flex-col lg:flex-row items-center overflow-hidden rounded-2xl sm:rounded-[28px] border-2 border-[#ffd84d80] bg-gradient-to-br from-[#210303] via-[#790909] to-[#a80e0e] shadow-2xl">
+
+            <!-- TEKS BERANDA -->
+            <div class="w-full lg:w-1/2 p-6 sm:p-8 md:p-10 lg:p-14">
+
+                <p class="text-gold text-xs font-extrabold tracking-[3px] mb-5">
+                    WELCOME TO TRIORA RAMEN
+                </p>
+
+                <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-5 text-[#fff8e9]">
+                    Taste The <span class="text-gold">Real</span> Japanese Ramen.
+                </h1>
+
+                <p class="text-sm leading-7 sm:leading-8 text-[#f8e6d1] mb-7">
+                    Nikmati kelezatan mie ramen dengan kuah yang gurih,
+                    mie yang kenyal, dan berbagai topping pilihan.
+                    Hadirkan pengalaman kuliner Jepang yang istimewa
+                    di setiap mangkuknya.
+                </p>
+
+                <a
+                    href="menu.html"
+                    class="inline-block rounded-full bg-gradient-to-r from-[#ffe16b] to-[#f5bd31] text-[#650606] px-6 sm:px-7 py-4 text-sm font-bold hover:-translate-y-1 transition"
+                >
+                    Explore Our Menu →
+                </a>
+
+            </div>
+
+            <!-- GAMBAR BERANDA -->
+            <div class="w-full lg:w-1/2 h-[250px] sm:h-[350px] lg:h-[500px]">
+
+                <img
+                    src="assets/hero.png"
+                    alt="Semangkuk ramen Jepang"
+                    class="w-full h-full object-cover"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU FAVORIT -->
+    <section class="px-4 sm:px-[8%] py-12 sm:py-16 bg-[#100909]">
+
+        <!-- JUDUL MENU -->
+        <div class="text-center mb-10 sm:mb-12">
+
+            <p class="text-[#ffd84d] text-xs font-extrabold tracking-[4px] mb-3">
+                CUSTOMER FAVORITES
+            </p>
+
+            <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl text-[#fff0d0]">
+                Menu Favorit Kami
+            </h2>
+
+            <p class="text-[#b9a99a] text-sm mt-3">
+                Nikmati pilihan ramen favorit dengan cita rasa istimewa.
+            </p>
+
+        </div>
+
+
+        <!-- GRID MENU -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7 max-w-6xl mx-auto">
+
+            <!-- SHOYU RAMEN -->
+            <div class="bg-gradient-to-br from-[#292020] to-[#100d0d] rounded-2xl overflow-hidden border border-[#ffd84d55] hover:border-[#ffd84d] hover:-translate-y-2 transition shadow-xl">
+
+                <div class="relative">
+
+                    <img
+                        src="assets/shoyu.jpeg"
+                        alt="Shoyu Ramen"
+                        class="w-full h-[220px] sm:h-60 lg:h-64 object-cover"
+                    >
+
+                    <span class="absolute top-4 left-4 bg-[#a50909] text-white text-xs font-bold px-4 py-2 rounded-full">
+                        BEST SELLER
+                    </span>
+
+                </div>
+
+                <div class="p-5 sm:p-6">
+
+                    <h3 class="font-serif text-xl text-[#ffd84d] mb-2">
+                        Shoyu Ramen
+                    </h3>
+
+                    <p class="text-[#c2b5a7] text-sm leading-6">
+                        Ramen dengan kuah kecap Jepang yang gurih,
+                        dilengkapi telur dan irisan ayam.
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5 pt-4 border-t border-[#ffd84d33]">
+
+                        <span class="text-[#ffd84d] font-extrabold text-lg">
+                            Rp66.000
+                        </span>
+
+                        <span class="text-[#ffd84d] text-sm">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MISO RAMEN -->
+            <div class="bg-gradient-to-br from-[#292020] to-[#100d0d] rounded-2xl overflow-hidden border border-[#ffd84d55] hover:border-[#ffd84d] hover:-translate-y-2 transition shadow-xl">
+
+                <div class="relative">
+
+                    <img
+                        src="assets/miso.jpeg"
+                        alt="Miso Ramen"
+                        class="w-full h-[220px] sm:h-60 lg:h-64 object-cover"
+                    >
+
+                    <span class="absolute top-4 left-4 bg-[#ffd84d] text-[#650606] text-xs font-bold px-4 py-2 rounded-full">
+                        SPECIAL MENU
+                    </span>
+
+                </div>
+
+                <div class="p-5 sm:p-6">
+
+                    <h3 class="font-serif text-xl text-[#ffd84d] mb-2">
+                        Miso Ramen
+                    </h3>
+
+                    <p class="text-[#c2b5a7] text-sm leading-6">
+                        Kuah miso yang kaya rasa, disajikan dengan
+                        mie kenyal dan topping pilihan.
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5 pt-4 border-t border-[#ffd84d33]">
+
+                        <span class="text-[#ffd84d] font-extrabold text-lg">
+                            Rp72.000
+                        </span>
+
+                        <span class="text-[#ffd84d] text-sm">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SPICY RAMEN -->
+            <div class="bg-gradient-to-br from-[#292020] to-[#100d0d] rounded-2xl overflow-hidden border border-[#ffd84d55] hover:border-[#ffd84d] hover:-translate-y-2 transition shadow-xl">
+
+                <div class="relative">
+
+                    <img
+                        src="assets/spicy.jpeg"
+                        alt="Spicy Ramen"
+                        class="w-full h-[220px] sm:h-60 lg:h-64 object-cover"
+                    >
+
+                    <span class="absolute top-4 left-4 bg-[#a50909] text-white text-xs font-bold px-4 py-2 rounded-full">
+                        SPICY FAVORITE
+                    </span>
+
+                </div>
+
+                <div class="p-5 sm:p-6">
+
+                    <h3 class="font-serif text-xl text-[#ffd84d] mb-2">
+                        Spicy Ramen
+                    </h3>
+
+                    <p class="text-[#c2b5a7] text-sm leading-6">
+                        Ramen dengan kuah pedas gurih untuk
+                        pencinta makanan bercita rasa kuat.
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5 pt-4 border-t border-[#ffd84d33]">
+
+                        <span class="text-[#ffd84d] font-extrabold text-lg">
+                            Rp60.000
+                        </span>
+
+                        <span class="text-[#ffd84d] text-sm">
+                            ★★★★★
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- TOMBOL LIHAT SEMUA MENU -->
+        <div class="text-center mt-10 sm:mt-12">
+
+            <a
+                href="menu.html"
+                class="inline-block bg-gradient-to-r from-[#ffe16b] to-[#f5bd31] text-[#650606] px-7 sm:px-8 py-4 rounded-full text-sm font-extrabold hover:-translate-y-1 transition shadow-lg"
+            >
+                Lihat Semua Menu →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-gradient-to-br from-black via-[#350303] to-[#650606] text-center px-4 sm:px-8 py-8 sm:py-10 border-t-4 border-gold">
+
+        <h2 class="font-serif text-gold text-2xl font-bold mb-3">
+            TRIORA RAMEN
+        </h2>
+
+        <p class="text-xs leading-7">
+            Authentic Taste, Unforgettable Moments.
+        </p>
+
+        <p class="text-xs leading-7">
+            Instagram: @trioraramen.id
+        </p>
+
+        <p class="text-xs leading-7">
+            © 2026 TRIORA RAMEN. All Rights Reserved.
+        </p>
+
+        <p class="text-xs leading-7">
+            Created by Restu, Riffa &amp; Tiara.
+        </p>
+
+    </footer>
+
+</body>
+</html>
